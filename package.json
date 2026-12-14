@@ -1,0 +1,62 @@
+{
+  "name": "creatorcheck",
+  "version": "0.1.0",
+  "description": "Audit YouTube, TikTok and Instagram creators for view bots, fake engagement and outlier-inflated averages from your terminal or AI agent. Free, local, no API key.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "creatorcheck": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "skills", "README.md", "LICENSE"],
+  "keywords": [
+    "influencer-audit",
+    "creator-analytics",
+    "youtube-audit",
+    "tiktok-audit",
+    "instagram-audit",
+    "fake-views",
+    "sponsorship-vetting",
+    "mcp",
+    "mcp-server",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/social-freak-ltd/creatorcheck.git"
+  },
+  "homepage": "https://github.com/social-freak-ltd/creatorcheck#readme",
+  "bugs": {
+    "url": "https://github.com/social-freak-ltd/creatorcheck/issues"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "biome check .",
+    "format": "biome check --write ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "citty": "^0.1.6",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.15.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
