@@ -1,0 +1,52 @@
+name: Platform changed
+description: YouTube, TikTok or Instagram changed its page and creatorcheck can't read it (a SCHEMA_DRIFT error, or empty results for a creator who clearly has posts).
+title: "[platform changed] "
+labels: ["platform-changed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Platforms change their pages without notice. When that breaks creatorcheck, it's our bug, and we aim to fix it within 48 hours.
+        A block (HTTP 429, a bot check, a captcha, Instagram's login page) is not a platform change: those clear on their own after a while.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - YouTube
+        - TikTok
+        - Instagram
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: creatorcheck version
+      description: Output of `creatorcheck --version`
+    validations:
+      required: true
+  - type: input
+    id: first-seen
+    attributes:
+      label: When did it start?
+      placeholder: 2026-12-14, worked the day before
+  - type: input
+    id: example
+    attributes:
+      label: A public account that shows the problem
+      description: A well-known public account is best. Please don't use a private person's account.
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `creatorcheck doctor`
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: Remove API keys.
+      render: text
+    validations:
+      required: true
