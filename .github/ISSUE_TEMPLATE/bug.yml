@@ -1,0 +1,71 @@
+name: Bug report
+description: Something in creatorcheck doesn't work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. If a platform changed its page and creatorcheck can't read it any more (a SCHEMA_DRIFT error), use the "Platform changed" form instead.
+        Please remove API keys from what you paste. If the bug isn't specific to one creator, use a well-known public account in your example rather than a private person.
+  - type: input
+    id: version
+    attributes:
+      label: creatorcheck version
+      description: Output of `creatorcheck --version`
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version and OS
+      placeholder: Node 22.11, macOS 15
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - YouTube
+        - TikTok
+        - Instagram
+        - Not platform-specific (scoring, output, MCP, CLI)
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Provider
+      options:
+        - local (default)
+        - socialfetch
+        - local with --fallback socialfetch
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Paste the output. For a scoring question, `-f json` output helps most.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `creatorcheck doctor`
+      render: text
