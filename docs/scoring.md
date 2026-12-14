@@ -115,7 +115,7 @@ The score runs from 0 to 100. Each flag takes points off, fails more than warns.
 
 | Verdict | When |
 |---|---|
-| `green` | Score **70 or more** and **no fail** flags |
+| `green` | Score **70 or more** and **no warn or fail** flags |
 | `yellow` | Score **45 to 69**, or only warnings |
 | `red` | Score **under 45**, or **any fail** flag |
 | `insufficient_data` | Fewer than **3** posts with view counts |
