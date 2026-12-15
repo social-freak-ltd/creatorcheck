@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "bin": {
-    "creatorcheck": "./dist/cli.js"
+    "creatorcheck": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -33,7 +33,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/social-freak-ltd/creatorcheck.git"
+    "url": "git+https://github.com/social-freak-ltd/creatorcheck.git"
   },
   "homepage": "https://github.com/social-freak-ltd/creatorcheck#readme",
   "bugs": {
